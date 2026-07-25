@@ -1,0 +1,127 @@
+/* General Styles */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #6d8e00; /* Warna hijau dasar */
+    background: linear-gradient(to bottom, #89a800, #4a6100);
+    color: white;
+}
+
+/* Header */
+header {
+    background-color: rgba(0,0,0,0.1);
+    padding: 20px 10%;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+    padding: 0;
+    margin-bottom: 40px;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-style: italic;
+    font-weight: bold;
+}
+
+.header-main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h1 {
+    font-size: 80px;
+    margin: 0;
+    font-style: italic;
+    font-family: 'Arial Black', sans-serif;
+}
+
+/* Categories */
+.categories {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 50px 0;
+}
+
+.cat-item {
+    text-align: center;
+}
+
+.circle-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 5px solid rgba(255,255,255,0.3);
+    background-size: cover;
+    margin-bottom: 10px;
+}
+
+/* Main Content */
+.content-section {
+    display: flex;
+    padding: 50px 10%;
+    background-color: rgba(0,0,0,0.05);
+    gap: 50px;
+}
+
+.welcome-text { flex: 2; }
+.feature-image { flex: 1; text-align: center; }
+
+.main-bird-circle img {
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    border: 8px solid rgba(255,255,255,0.2);
+}
+
+.checklist {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    list-style: none;
+    padding: 0;
+}
+
+.checklist li::before {
+    content: "✓ ";
+    color: #ffd700;
+}
+
+/* Footer */
+footer {
+    background-color: #222c00;
+    padding: 40px 10% 20px;
+    font-size: 13px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.widget h4 {
+    border-bottom: 1px solid #4a6100;
+    padding-bottom: 10px;
+    color: #89a800;
+}
+
+.copyright {
+    text-align: center;
+    margin-top: 40px;
+    border-top: 1px solid #333;
+    padding-top: 20px;
+}.circle-img {
+    transition: all 0.4s ease; /* Menghaluskan pergerakan */
+    cursor: pointer;
+}
+
+.contact-info {
+    cursor: pointer;
+}
